@@ -6,7 +6,7 @@ Overwatch 2 is a popular team-based multiplayer hero shooter developed by Blizza
 
 ## 📥 Download Cheat For Overwatch 2
 
-[![DOWNLOAD OVERWATCH 2 CHEAT](https://img.shields.io/badge/DOWNLOAD-OVERWATCH_2_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD OVERWATCH 2 CHEAT](https://img.shields.io/badge/DOWNLOAD-OVERWATCH_2_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Security notice:** The download destination and file have not been independently verified. Be careful when accessing unfamiliar files, and never share your Battle.net account credentials with third-party services.
 
